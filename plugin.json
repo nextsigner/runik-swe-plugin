@@ -1,0 +1,6 @@
+{
+    "nombre": "runik-swe-plugin",
+    "version": "1.0.0",
+    "modulo": "runik.Swe",
+    "descripcion": "Cálculos astronómicos y astrológicos con Swiss Ephemeris: cuerpos, casas, retornos, lunas y eclipses"
+}
