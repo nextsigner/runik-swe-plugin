@@ -87,7 +87,7 @@ Todas las fechas son del calendario gregoriano. `gmt` son las horas de diferenci
 **Atención:** en `getBodiePosJson` va primero la longitud, y en `getHousesPos` primero la latitud.
 
 Cuerpos: 0 Sol, 1 Luna, 2 Mercurio, 3 Venus, 4 Marte, 5 Júpiter, 6 Saturno, 7 Urano, 8 Neptuno, 9 Plutón,
-11 Nodo Norte, 12 Lilith, 15 Quirón, 16 Pholus, 17 Ceres, 18 Pallas, 19 Juno, 20 Vesta, 57 Selena.
+11 Nodo Norte, 12 Lilith, 15 Quirón, 16 Pholus, 17 Ceres, 18 Pallas, 19 Juno, 20 Vesta, 56 Selena (Luna Blanca).
 
 ## Efemérides
 
