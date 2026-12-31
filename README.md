@@ -94,6 +94,12 @@ Cuerpos: 0 Sol, 1 Luna, 2 Mercurio, 3 Venus, 4 Marte, 5 Júpiter, 6 Saturno, 7 U
 La carpeta `ephe` cubre los años 1200 a 2399, igual que la APK. Para otras fechas se agregan ahí los
 `.se1` que [publica Astrodienst](https://github.com/aloistr/swisseph/tree/master/ephe).
 
+## Runik Linux
+
+También está compilado para Runik Linux (Alpine 3.24, `linux-x86_64`). Funciona igual que en Android.
+
+Se compila dentro de Alpine 3.24 con `sh compilar_linux.sh`. No sirve para Ubuntu ni otras distribuciones con glibc.
+
 ## Licencia
 
 Swiss Ephemeris es Copyright (C) 1997-2021 Astrodienst AG, y se usa bajo la licencia

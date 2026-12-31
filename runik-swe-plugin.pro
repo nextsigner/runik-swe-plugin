@@ -12,7 +12,7 @@ INCLUDEPATH += swisseph
 
 # Swiss Ephemeris (AGPL 3: ver README.md)
 DEFINES += USE_QUICK_SORT
-QMAKE_CFLAGS += -w
+QMAKE_CFLAGS += -w -std=gnu17
 
 # Las APK de Runik hasta la v1.12.29.1 traen su propia copia de la biblioteca: que no se mezclen
 QMAKE_CFLAGS += -fvisibility=hidden
